@@ -1,7 +1,7 @@
 ## PlusUI Open Demo v1.2
 This beta of PlusUI brings a number of features and changes to enhance the overall experience while using the site. Many smaller changes and bug fixes have been made to make things both look AND feel smoother and more consistent.
 
-### ****************************Control Panel:****************************
+### ****************************Control Panel****************************
 
 - You can now swipe on the time/date card to show the control panel on touchscreens
 - Fixed broken links in aboutMe
@@ -32,6 +32,10 @@ This beta of PlusUI brings a number of features and changes to enhance the overa
     - Renamed to experimental cards
     - New Siri animation card
     - New Futur3Sn0w parallax card
+- Card states
+    - ‘Parallax’ card for 3D cards
+    - ‘Normal’ cards for basic information
+    - ‘Actionable’ cards for links and other controls
 
 ### Misc
 
