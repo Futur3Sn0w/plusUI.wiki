@@ -1,0 +1,40 @@
+## PlusUI Open Demo v1.2
+This beta of PlusUI brings a number of features and changes to enhance the overall experience while using the site. Many smaller changes and bug fixes have been made to make things both look AND feel smoother and more consistent.
+
+### ****************************Control Panel:****************************
+
+- You can now swipe on the time/date card to show the control panel on touchscreens
+- Fixed broken links in aboutMe
+- Removed compact mode experiment
+    - All code and references have been removed
+    - Impractical when implemented
+
+### **********Shelf**********
+
+- You can now tap the wallCard to expand/collapse the shelf
+- Removed separate expand/collapse button
+- Refined shelf label for better readability
+- Shelf label now appears in the wallCard while hovering
+- Refined shelf collapse/expand animations
+- New option to dock the shelf
+    - Expands shelf to full-screen width, aligning to bottom left
+    - Black gradient backdrop, no collapsed mode
+    - wallCard changes to indicate docked shelf
+
+### Cards
+
+- Actionable cards (e.g. Shortcuts) will no longer shrink when interacting
+- Refined wallCard buttons
+- Reworked tilt API in preparation for card creator template access
+- Cards now have a ‘lift’ animation when hovered, though this will likely change (again) in the future
+- Restructured weather and shortcut cards
+- Debug cards
+    - Renamed to experimental cards
+    - New Siri animation card
+    - New Futur3Sn0w parallax card
+
+### Misc
+
+- Created a consistent style and size for inputs and sections
+- Fixed dark-mode colors
+- Made clickable elements more obvious
