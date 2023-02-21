@@ -57,5 +57,3 @@ Parallax cards will now move around when hovered
 
 ### 28693c9 - Click-to-close
 You can now click/tap the grabber on the right-side of the shelf to collapse it. Great for viewing the current backdrop!
-
-### Open Beta v1.0
