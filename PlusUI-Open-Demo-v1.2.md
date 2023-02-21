@@ -1,4 +1,3 @@
-## PlusUI Open Demo v1.2
 This beta of PlusUI brings a number of features and changes to enhance the overall experience while using the site. Many smaller changes and bug fixes have been made to make things both look AND feel smoother and more consistent.
 
 ### ****************************Control Panel****************************
