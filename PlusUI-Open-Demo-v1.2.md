@@ -1,15 +1,14 @@
-This beta of PlusUI brings a number of features and changes to enhance the overall experience while using the site. Many smaller changes and bug fixes have been made to make things both look AND feel smoother and more consistent.
+Version 1.2 of PlusUI brings a number of features and changes to enhance the overall experience while using the site. Many smaller changes and bug fixes have been made to make things both look AND feel smoother and more consistent.
 
-### ****************************Control Panel****************************
-
+## Open Demo v1.2
+### Control Panel
 - You can now swipe on the time/date card to show the control panel on touchscreens
 - Fixed broken links in aboutMe
 - Removed compact mode experiment
     - All code and references have been removed
     - Impractical when implemented
 
-### **********Shelf**********
-
+### Shelf
 - You can now tap the wallCard to expand/collapse the shelf
 - Removed separate expand/collapse button
 - Refined shelf label for better readability
@@ -21,7 +20,6 @@ This beta of PlusUI brings a number of features and changes to enhance the overa
     - wallCard changes to indicate docked shelf
 
 ### Cards
-
 - Actionable cards (e.g. Shortcuts) will no longer shrink when interacting
 - Refined wallCard buttons
 - Reworked tilt API in preparation for card creator template access
@@ -37,7 +35,29 @@ This beta of PlusUI brings a number of features and changes to enhance the overa
     - ‘Actionable’ cards for links and other controls
 
 ### Misc
-
 - Created a consistent style and size for inputs and sections
 - Fixed dark-mode colors
 - Made clickable elements more obvious
+***
+
+## Open Demo v1.2.1
+
+### Shelf
+- Hiding/showing cards in edit mode now works properly
+- The shelfLabel will no longer appear when hovered on the wallCard
+- wallCard
+    - No longer scrolls with other cards
+    - No longer closes shelf when clicking on buttons
+    - Buttons are now much more visible and show by default on touchscreens
+- Further refined animations when transitioning between states (close/open, left/center/right, docked)
+- Fixed the vibration glitch that would show when closing the shelf
+- Fixed horizontal overflow in all states (close/open, left/center/right, docked)
+- Fixed a handful of bugs with the new docked mode
+
+### Control Panel
+- Reworked slideout animation
+- You can now tap or click the timeDate panel to open the aboutMe
+- The version number is now shown in the timeDate panel
+
+### Known bugs
+- Shelf may appear buggy or glitched at times. Try force-reloading (Shift+Refresh) to fix.
