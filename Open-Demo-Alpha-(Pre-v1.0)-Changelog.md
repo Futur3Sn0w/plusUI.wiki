@@ -1,4 +1,4 @@
-Changes here will be in chronological order from top to bottom (top is oldest, bottom is newest).
+Changes are in chronological order from top to bottom (top is oldest, bottom is newest).
 These are changes that were made before the Open Demo was available, so these changes might not be as detailed.
 ***
 ### 9bc4418 - Battery fixes
