@@ -61,3 +61,25 @@ Version 1.2 of PlusUI brings a number of features and changes to enhance the ove
 
 ### Known bugs
 - Shelf may appear buggy or glitched at times. Try force-reloading (Shift+Refresh) to fix.
+***
+
+## Open Demo v1.2.2
+
+### Fixes
+
+- Shelf no longer moves up and down while opening/closing
+- Unsplash backdrop filter now restores any previous filter used
+
+### Changes
+
+- New ‘Notes’ card
+    - Click in the white space below the card to type notes
+    - Changes are saved automatically
+    - Follows site theme
+- New ‘Card parallax effects’ toggle
+    - Disabling will make effected cards lift upwards instead of using parallax effect
+- Reworked parallax animation with new provider
+- Implemented finalized shelf label design
+    - Current Unsplash filter appears when hovered over the shelf
+    - Early implementation, there will be bugs
+    - Touch support is spotty but fixes *********are coming*********
