@@ -83,3 +83,18 @@ Version 1.2 of PlusUI brings a number of features and changes to enhance the ove
     - Current Unsplash filter appears when hovered over the shelf
     - Early implementation, there will be bugs
     - Touch support is spotty but fixes *********are coming*********
+***
+
+## Open Demo v1.2.3
+
+### Fixes
+
+- Fixed a recurring issue that would cause the wallpaper auto-refresh to fail
+- Fixed touchscreen shelfLabel
+- Fixed shelfLabel in collapsed shelf state
+
+### Changes
+
+- wallCard
+    - Refreshed wallBtns
+    - Fixed shelfLabel in edit & collapsed states, and on touchscreens
