@@ -53,3 +53,8 @@ Version 1.4 of PlusUI adds a handful of smaller features, new cards, and enables
 ### Misc
 
 - Made nearly all clickable elements animate on interaction
+
+***
+
+## Open Demo v1.4b/c
+- Hotfixes for theme sync bug
